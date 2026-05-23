@@ -1,1 +1,1 @@
-# mySimplex
+# lp_benchmark
